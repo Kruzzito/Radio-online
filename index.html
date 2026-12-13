@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#121212">
+  <title>Radio Web</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="radio-container">
+    <header class="radio-header">
+      <h1>Sintonizador Web</h1>
+      <button id="btn-instalar" class="btn-install oculto">Instalar App</button>
+    </header>
+
+    <section class="player-card">
+      <div class="station-info">
+        <span id="estado-conexion" class="badge">Detenido</span>
+        <h2 id="estacion-actual">Selecciona una estación</h2>
+        <p id="genero-actual">---</p>
+      </div>
+
+      <div class="controls">
+        <button id="btn-play-pause" class="btn-primary" disabled>▶ Reproducir</button>
+        <div class="volume-control">
+          <label for="volumen">Vol</label>
+          <input type="range" id="volumen" min="0" max="1" step="0.05" value="0.8">
+        </div>
+      </div>
+    </section>
+
+    <section class="station-list-section">
+      <h3>Estaciones disponibles</h3>
+      <ul id="lista-estaciones" class="station-list"></ul>
+    </section>
+  </main>
+
+  <audio id="audio-player" preload="none"></audio>
+  <script src="app.js"></script>
+</body>
+</html>

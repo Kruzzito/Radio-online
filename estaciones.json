@@ -1,0 +1,20 @@
+[
+  {
+    "id": "lofi-beats",
+    "nombre": "Lofi Hip Hop Radio",
+    "genero": "Chill / Estudio",
+    "url": "https://play.streamafrica.net/lofiradio"
+  },
+  {
+    "id": "jazz-groove",
+    "nombre": "The Jazz Groove",
+    "genero": "Jazz / Instrumental",
+    "url": "https://audio-edge-es6pf.mia.g.radiomast.io/ref-128k-mp3-stereo"
+  },
+  {
+    "id": "synthwave",
+    "nombre": "Nightride FM",
+    "genero": "Synthwave / Retro",
+    "url": "https://stream.nightride.fm/nightride.m4a"
+  }
+]
